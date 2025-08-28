@@ -6,9 +6,10 @@ CC = gcc
 # Compiler flags:
 # -Wall: Enable all common warnings
 # -Wextra: Enable extra warnings
+# -w: No warnings
 # -g: Include debugging information in the binary
 # -std=c11: Use the C11 standard
-CFLAGS = -Wall -Wextra -g -std=c11
+CFLAGS = -w -g 
 
 # List all the target executable files you want to build.
 TARGETS = hello arrays stack_error heap_solution strings_printf person

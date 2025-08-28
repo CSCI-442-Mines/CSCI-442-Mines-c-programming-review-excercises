@@ -17,12 +17,6 @@ int *gen_array() {
 }
 
 int main(void) {
-
-    int arr[10]; // 'arr' is allocated on the stack 
-    printf("Inside gen_array, arr is at address: %p\n", arr);
-
-
-    
     int *my_arr = gen_array();
     printf("Inside main, my_arr points to address: %p\n", my_arr);
 

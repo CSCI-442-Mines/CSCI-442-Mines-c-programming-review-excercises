@@ -9,7 +9,7 @@ int *gen_array() {
         arr[i] = i * 10;
     }
 
-    printf("Inside gen_array, arr is at address: %p\n", arr);
+    printf("Inside gen_array, arr is at address: %p\n", (void*)arr);
     fflush(stdout); // Ensure the print statement is flushed to the console
     
     // We return a pointer to 'arr', but 'arr' is destroyed when the function returns! 

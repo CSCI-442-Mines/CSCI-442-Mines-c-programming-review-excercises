@@ -50,3 +50,12 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+hello
+arrays
+heap_solution
+person
+stack_error
+strings_printf
+
+.ccls-cache

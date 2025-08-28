@@ -3,7 +3,7 @@
 
 // This function correctly returns a pointer to heap memory.
 int *gen_array() {
-    // Allocate space for 10 integers on the heap [cite: 96]
+    // Allocate space for 10 integers on the heap 
     int *arr = malloc(10 * sizeof(int));
 
     // It's good practice to check if malloc succeeded.
@@ -15,6 +15,8 @@ int *gen_array() {
         arr[i] = i * 10;
     }
 
+    printf("Inside gen_array, arr is at address: %p\n", arr);
+
     // This pointer is safe to return because heap memory persists across function calls.
     return arr;
 }
@@ -22,13 +24,15 @@ int *gen_array() {
 int main(void) {
     int *my_arr = gen_array();
 
+    printf("In main, returned my_arr is at address: %p\n", my_arr);
+
     if (my_arr != NULL) {
         printf("Value of my_arr[0]: %d\n", my_arr[0]);
         printf("Value of my_arr[5]: %d\n", my_arr[5]);
 
-        // For every malloc, there must be a free! [cite: 189]
+        // For every malloc, there must be a free! 
         // This returns the memory to the OS.
-        free(my_arr); // [cite: 97]
+        free(my_arr); 
     }
 
     return 0;

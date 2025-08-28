@@ -11,7 +11,7 @@ CC = gcc
 CFLAGS = -Wall -Wextra -g -std=c11
 
 # List all the target executable files you want to build.
-TARGETS = hello arrays stack_bad heap_good strings_printf person
+TARGETS = hello arrays stack_error heap_solution strings_printf person
 
 # The 'all' target is the default.
 # Running 'make' or 'make all' will build all executables listed in TARGETS.
